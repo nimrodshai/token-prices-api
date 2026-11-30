@@ -6,7 +6,7 @@
   "unit": "per_1m_tokens",
   "sourceUrl": "https://developers.openai.com/api/docs/pricing.md",
   "fetched": false,
-  "fetchedAt": "2026-11-23T17:51:35.386088+00:00",
+  "fetchedAt": "2026-11-30T18:55:13.893106+00:00",
   "cacheTtlSeconds": 604800,
   "prices": [
     {
